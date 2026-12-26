@@ -1,4 +1,4 @@
-// Creator: Member 2 | Tester: [name]
+// Creator: Muhamad Syazmi Rafizee bin Rasid (84630) | Tester: Muhammad Shamsul Arif bin Arman (99980)
 import java.awt.*;
 import java.util.*;
 import javax.swing.*;
